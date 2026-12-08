@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "cases": 2916,
+  "reference_states_independently_checked": 37908,
+  "policy_query_receipts": 233280,
+  "scalar_and_interval_fields": 1239300,
+  "all_calibration_and_oracle_placements_exhaustively_optimal": true,
+  "lexicographic_tie_breaks_match": true,
+  "cohort_factorial_and_all_inputs_verified": true,
+  "all_paired_and_aggregate_fields_match": true,
+  "seconds": 0.8807607500057202,
+  "scope": "Closed-form last-event component oracle plus exhaustive milestone combinations; no scorer imports or DP reuse"
+}

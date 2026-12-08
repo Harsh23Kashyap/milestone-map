@@ -1,0 +1,48 @@
+{
+  "at": "2026-12-08T07:44:39.715989+00:00",
+  "paper": "Using Transcription and Replay in Analysis of Groupware Applications",
+  "url": "https://www.cs.brandeis.edu/~seth/papers/online-ethnographic-analysis.pdf",
+  "version": "Author-hosted historical MITRE-affiliated ten-page copy; PDF metadata created2006-05-20; homepage lists CS-05-259/MTR06B0000016",
+  "sha256": "576144c3309ce06254400b1ecdb292004b37a90664c7dcb52fef2fd80b3fd828",
+  "physical_pages": 10,
+  "text_lines": 629,
+  "text_ranges_read": [
+    [
+      1,
+      220
+    ],
+    [
+      221,
+      440
+    ],
+    [
+      441,
+      629
+    ]
+  ],
+  "all_text_read": true,
+  "all_renders_seen": true,
+  "rendered_pages": 10,
+  "figures_read": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "tables_read": [
+    1,
+    2
+  ],
+  "definition_1_read": true,
+  "appendices": "None present",
+  "critical_note": "Printed Definition1step4 says X>J>=I while step2 requires J<I. Replay will explicitly implement surrounding prose J<X<=I, without claiming faithful execution of the contradictory literal inequality or an upstream code defect.",
+  "source_code": "No toolkit source/license acquired; two historic project/lab URLs timed out; MITRE PDF403 retained; no upstream execution",
+  "official_profile_full_text_read": true,
+  "study_designed": true,
+  "study_scored": true,
+  "sealed_cases": 2916,
+  "validation": "analysis/independent-validation.json",
+  "controls": "analysis/controls.json"
+}

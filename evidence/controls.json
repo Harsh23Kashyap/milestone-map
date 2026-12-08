@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "hand_assertion_groups": 9,
+  "invalid_contexts_rejected": 9,
+  "invalid_milestone_sets_rejected": 4,
+  "planted_corruptions_detected": 8,
+  "clean_same_environment_replay_byte_identical": true,
+  "fresh_outputs_independently_checked": true,
+  "original_outputs_preserved": true,
+  "seconds": 2.760868416997255
+}
