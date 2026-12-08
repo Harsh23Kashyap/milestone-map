@@ -1,0 +1,72 @@
+{
+  "cases": 2916,
+  "queries_per_policy": 46656,
+  "policy_query_receipts": 233280,
+  "state_mismatches": 0,
+  "paired_calibrated_vs_baselines": {
+    "uniform-position": {
+      "all": {
+        "lower": 968,
+        "tie": 503,
+        "higher": 1445
+      },
+      "stable": {
+        "lower": 441,
+        "tie": 45,
+        "higher": 0
+      },
+      "changed": {
+        "lower": 527,
+        "tie": 458,
+        "higher": 1445
+      }
+    },
+    "uniform-work": {
+      "all": {
+        "lower": 925,
+        "tie": 559,
+        "higher": 1432
+      },
+      "stable": {
+        "lower": 437,
+        "tie": 49,
+        "higher": 0
+      },
+      "changed": {
+        "lower": 488,
+        "tie": 510,
+        "higher": 1432
+      }
+    }
+  },
+  "totals": {
+    "uncached": {
+      "query_work": 856944,
+      "including_preparation_work": 856944,
+      "event_applications": 281232
+    },
+    "uniform-position": {
+      "query_work": 279486,
+      "including_preparation_work": 384462,
+      "event_applications": 91278
+    },
+    "uniform-work": {
+      "query_work": 276594,
+      "including_preparation_work": 381570,
+      "event_applications": 89730
+    },
+    "calibrated": {
+      "query_work": 351553,
+      "including_preparation_work": 456529,
+      "event_applications": 123161
+    },
+    "oracle": {
+      "query_work": 87732,
+      "including_preparation_work": 192708,
+      "event_applications": 36228
+    }
+  },
+  "max_calibrated_oracle_regret": 988,
+  "cohort_sha256": "3a0e13fe715f36000f2c029550f9bf11d54c8e625e84b8862df7b2d656b4646b",
+  "study_sha256": "89c37f8d5f3ec5adc8d692026a57cffc1fd526050c1b57a35531a56f589b2ac9"
+}
